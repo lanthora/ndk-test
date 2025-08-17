@@ -1,0 +1,4 @@
+[workspace]
+resolver = "2"
+members = ["ndk-test", "ndk-test-ffi"]
+default-members = ["ndk-test-ffi"]
